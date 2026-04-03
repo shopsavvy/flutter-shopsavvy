@@ -1,0 +1,20 @@
+name: flutter_shopsavvy
+description: Flutter package with widgets and client for ShopSavvy Data API — product search, price comparison, and deal discovery.
+version: 1.0.0
+homepage: https://shopsavvy.com/data
+repository: https://github.com/shopsavvy/flutter-shopsavvy
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+  flutter: ">=3.10.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.1.0
+  cached_network_image: ^3.3.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
